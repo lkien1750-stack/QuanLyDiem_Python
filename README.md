@@ -23,4 +23,3 @@ QuanLyDiem_Python/
 ├── .gitignore
 ├── LICENSE
 └── README.md
-EOL
