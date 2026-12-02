@@ -23,3 +23,18 @@ QuanLyDiem_Python/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+
+## Hướng dẫn chạy chương trình và kiểm thử
+
+Chạy kiểm thử đơn vị:
+
+```bash
+python3 -m unittest discover -s tests
+
+## Thông tin tác giả
+
+- Họ tên: Kien Luong Van
+- Mã sinh viên: 2400151
+- Lớp: CNTT 4818
+- Học phần: Linux và Lập trình mã nguồn mở
+- GitHub: lkien1750-stack
