@@ -1,0 +1,13 @@
+BÁO CÁO KẾT QUẢ HỌC TẬP SINH VIÊN
+------------------------------------------------------------------------
+Mã SV      Họ tên               Python   CSDL     ĐTB      Xếp loại    
+------------------------------------------------------------------------
+SV01       Nguyen An            8.00     7.50     7.75     Khá         
+SV02       Tran Binh            9.00     8.50     8.75     Giỏi        
+SV03       Le Chi               6.00     5.50     5.75     Trung bình  
+SV04       Pham Dung            4.50     5.00     4.75     Yếu         
+SV05       Hoang Em             7.00     7.00     7.00     Khá         
+------------------------------------------------------------------------
+Tổng số sinh viên: 5
+Điểm trung bình cao nhất: 8.75
+Sinh viên đạt kết quả cao nhất: Tran Binh (SV02) - ĐTB: 8.75
